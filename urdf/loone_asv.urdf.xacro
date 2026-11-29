@@ -46,7 +46,7 @@
   <xacro:arg name="camera_name"  default="zedx"/>
   <xacro:arg name="camera_model" default="zedx"/>
 
-  <xacro:include filename="$(find zed_wrapper)/urdf/zed_macro.urdf.xacro"/>
+  <xacro:include filename="$(find zed_description)/urdf/zed_macro.urdf.xacro"/>
 
   <!-- ============================ Tunable geometry ============================ -->
   
